@@ -1,0 +1,44 @@
+{
+  "name": "Sol Meme Coin",
+  "symbol": "SOLMEME",
+  "description": "A revolutionary Solana meme coin with 4M total supply and automatic burning mechanism. 1000 tokens burn every hour for unsold tokens, creating natural deflationary pressure.",
+  "image": "https://raw.githubusercontent.com/your-repo/sol-meme-coin/main/assets/logo.png",
+  "external_url": "https://pump.fun",
+  "attributes": [
+    {
+      "trait_type": "Total Supply",
+      "value": "4,000,000"
+    },
+    {
+      "trait_type": "Burn Rate",
+      "value": "1000 tokens/hour"
+    },
+    {
+      "trait_type": "Decimals",
+      "value": "6"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Launch Platform",
+      "value": "Pump.fun"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/your-repo/sol-meme-coin/main/assets/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "YOUR_WALLET_ADDRESS",
+        "share": 100
+      }
+    ]
+  }
+}

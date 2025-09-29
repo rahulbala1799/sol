@@ -1,0 +1,21 @@
+[package]
+name = "sol-meme-coin"
+version = "0.1.0"
+description = "A Solana meme coin with 4M total supply and automatic burning mechanism"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "sol_meme_coin"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.28.0"
+anchor-spl = "0.28.0"
+solana-program = "~1.16.0"
